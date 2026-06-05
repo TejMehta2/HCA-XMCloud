@@ -1,0 +1,121 @@
+﻿---
+ID: "a5378e59-24f6-4cc5-b4fd-82e77550b996"
+Parent: "4b129700-c6dd-4467-b4af-2d13bd7420e5"
+Template: "0b18db9e-acec-4f9e-99c0-61a20535af37"
+Path: "/sitecore/content/HCA/HCA-Main/Home/QA/Components/EQTRHCA33_1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 100
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: 
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f3b7e65b-4537-4e1b-8892-f7c4f9c06cdc"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{C46F5C59-CBBE-4AFA-B1DD-2236E3F625DA}"
+          s:ds="{FA22236C-8AA9-4195-A767-994A8ED45410}"
+          s:id="{994091D4-153B-4CE9-B394-52AB8C5F491D}"
+          s:par="HeadingTag&amp;HeadingSize=display-1&amp;GridParameters&amp;FieldNames=%7BBEFE0627-542F-4DDA-A24D-AE90D457D820%7D&amp;Styles&amp;Theme&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+          s:ph="headless-main"
+          s:ccb="Clear on publish" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{A13D3E8C-AC8D-4679-8F4C-CC2B6335986E}"
+              p:before="*"
+              s:ds="local:/Data/Call Us today"
+              s:id="{E2ACB40C-B73B-4BE1-8B5C-4498D9920248}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BEA48E2B2-C94A-44A0-AEBF-6CB1232508B8%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
+              s:ph="/headless-main/cta-buttons-1" />
+            <r
+              uid="{F4E246A1-2897-480E-A10C-CB8F980294A4}"
+              p:after="r[@uid='{A13D3E8C-AC8D-4679-8F4C-CC2B6335986E}']"
+              s:ds="local:/Data/Call Us today 4"
+              s:id="{E2ACB40C-B73B-4BE1-8B5C-4498D9920248}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BEA48E2B2-C94A-44A0-AEBF-6CB1232508B8%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9"
+              s:ph="/headless-main/cta-buttons-1" />
+            <r
+              uid="{B6EEDC78-7500-4C45-95B9-07E561A34B69}"
+              p:after="r[@uid='{F4E246A1-2897-480E-A10C-CB8F980294A4}']"
+              s:ds="local:/Data/Call Us today 2"
+              s:id="{E2ACB40C-B73B-4BE1-8B5C-4498D9920248}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B59C9C39D-B2EF-478B-B102-B2C7EE04C0A9%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6"
+              s:ph="/headless-main/cta-buttons-1" />
+            <r
+              uid="{A1826D76-296F-4F4D-AF89-272921EC54DD}"
+              p:after="r[@uid='{B6EEDC78-7500-4C45-95B9-07E561A34B69}']"
+              s:ds="local:/Data/Call Us today 4"
+              s:id="{E2ACB40C-B73B-4BE1-8B5C-4498D9920248}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B59C9C39D-B2EF-478B-B102-B2C7EE04C0A9%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7"
+              s:ph="/headless-main/cta-buttons-1" />
+            <r
+              uid="{3C05EBF0-57ED-45ED-B279-7FDAAD501A3D}"
+              p:after="r[@uid='{A1826D76-296F-4F4D-AF89-272921EC54DD}']"
+              s:ds="local:/Data/Call Us today 6"
+              s:id="{E2ACB40C-B73B-4BE1-8B5C-4498D9920248}"
+              s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B59C9C39D-B2EF-478B-B102-B2C7EE04C0A9%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8"
+              s:ph="/headless-main/cta-buttons-1" />
+            <r
+              uid="{C46F5C59-CBBE-4AFA-B1DD-2236E3F625DA}"
+              s:ds=""
+              s:par="HeadingBeforeTitle&amp;DisableHeadersToggle&amp;HeadingTag&amp;HeadingSize&amp;GridParameters&amp;FieldNames=%7BBEFE0627-542F-4DDA-A24D-AE90D457D820%7D&amp;Styles&amp;Theme&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" />
+          </d>
+        </r>
+    - ID: "25ad52f7-bae0-4ad4-9032-edc7050e981c"
+      Hint: Heading
+      Value: This is heading
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240101T085640Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\carmen.popovici@eqtr.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\carmen.popovici@eqtr.com
+    - ID: "77332344-9643-4f3c-96fc-e015f6b423de"
+      Hint: Text
+      Value: <p>Quis laboris proident sint amet id cillum do dolor in tempor est. Exercitation aute sint tempor eu ut aliquip commodo enim nulla et laborum et culpa minim.</p>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e86f2336-b3b4-49f8-8661-eeeb0bb1e5e5"
+    - ID: "9def8dc9-3351-41a7-82c4-2c7f56f95e25"
+      Hint: Image
+      Value: |
+        <image mediaid="{6F21AC22-2E9D-424A-8CE4-D848DE66218C}" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\bartek.glomski@eqtr.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20250418T102444Z
+    - ID: "dd6c2904-20c1-4670-b538-d523f08e60f0"
+      Hint: Title
+      Value: Call us Today CTA variants

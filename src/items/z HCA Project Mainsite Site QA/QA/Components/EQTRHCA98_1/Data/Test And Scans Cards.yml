@@ -1,0 +1,41 @@
+﻿---
+ID: "f0b51c9b-088f-4a81-8eb2-1308a3c88c71"
+Parent: "0a19d4f9-63c0-4d9b-a03a-1f3ad626f9f2"
+Template: "9177c689-fd19-42f1-b157-0980ba967fce"
+Path: "/sitecore/content/HCA/HCA-Main/Home/QA/Components/EQTRHCA98_1/Data/Test And Scans Cards"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20240318T100335Z
+    - ID: "694439b2-0b3a-4b7b-9df0-04a530b796eb"
+      Hint: TestAndScans
+      Value: |
+        {2130AB17-86E7-413A-A9B7-EF39ABACF5FE}
+        {EF759BB7-DC29-4C33-8A02-7919C84EA185}
+    - ID: "838e0417-a20d-40ce-b8f3-51a29cf1ea3f"
+      Hint: NumberOfCards
+      Value: 6
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "df81e219-5d87-4045-9347-7f21394395ab"
+    - ID: "a902abe7-6f90-452b-98d4-62a9d12d1df0"
+      Hint: CTALink
+      Value: |
+        <link text="View all &lt;b&gt;{{EntityName}} tests &amp; scans&lt;/b&gt;" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{7B773C15-0CE4-4CCC-866A-A1BEA1CB8894}" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\bartek.glomski@eqtr.com
+    - ID: "d6435d03-6a4a-48f8-9b2c-fb059057d1fb"
+      Hint: Title
+      Value: "{{EntityName}} tests & scans"
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20240614T182410Z
+    - ID: "e5e0f48b-6019-4c9b-83b0-1a3dced02373"
+      Hint: CTACardText
+      Value: Learn more
