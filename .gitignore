@@ -83,5 +83,6 @@ packages/
 src/component-library/node_modules
 *.tsbuildinfo
 
-/src/hcamain/src/temp
+/src/hcamain/src/temp/*
+!/src/hcamain/src/temp/.gitignore
 /src/undefined/component-library
